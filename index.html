@@ -1,0 +1,611 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Muthuselvam — AI Developer &amp; Software Engineer</title>
+  <meta name="description" content="Personal portfolio of Muthuselvam — AI Developer & Software Engineer. Building intelligent solutions. Turning ideas into reality." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=JetBrains+Mono:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="/src/styles/main.css" />
+  <link rel="stylesheet" href="/src/styles/sections.css" />
+</head>
+<body>
+  <div class="scroll-progress-bar" id="scrollProgressBar" aria-hidden="true"></div>
+
+  <!-- Floating Pill Navbar -->
+  <header class="navbar-wrap">
+    <nav class="navbar" aria-label="Primary navigation">
+      <a href="#hero" class="nav-brand" aria-label="Muthuselvam Home">MM</a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+        <li><a href="#skills" class="nav-link" data-section="skills">Skills</a></li>
+        <li><a href="#work" class="nav-link" data-section="work">Work</a></li>
+        <li><a href="#experience" class="nav-link" data-section="experience">Experience</a></li>
+        <li><a href="#hackathons" class="nav-link" data-section="hackathons">Hackathons</a></li>
+        <li><a href="#certificates" class="nav-link" data-section="certificates">Certificates</a></li>
+        <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+      </ul>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </nav>
+  </header>
+
+  <div class="mobile-nav" id="mobileNav" aria-label="Mobile navigation">
+    <a href="#about" class="nav-link" data-section="about">01 // About</a>
+    <a href="#skills" class="nav-link" data-section="skills">02 // Skills</a>
+    <a href="#work" class="nav-link" data-section="work">03 // Work</a>
+    <a href="#experience" class="nav-link" data-section="experience">04 // Experience</a>
+    <a href="#hackathons" class="nav-link" data-section="hackathons">05 // Hackathons</a>
+    <a href="#certificates" class="nav-link" data-section="certificates">06 // Certificates</a>
+    <a href="#contact" class="nav-link" data-section="contact">07 // Contact</a>
+  </div>
+
+  <main>
+    <!-- ================================================================
+         1. FULL-SCREEN HERO SECTION
+         ================================================================ -->
+    <section id="hero" class="hero">
+      <div class="hero-bg-word" id="heroBgWord" aria-hidden="true">MUTHUSELVAM</div>
+
+      <!-- Hand-drawn Sparkle Doodles -->
+      <svg class="hero-doodle-sparkle top-left" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M32 4C33 20 44 31 60 32C44 33 33 44 32 60C31 44 20 33 4 32C20 31 31 20 32 4Z" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#FFF04D" />
+      </svg>
+      <svg class="hero-doodle-sparkle top-right" viewBox="0 0 64 64" fill="none" aria-hidden="true">
+        <path d="M26 8L30 22L44 26L30 30L26 44L22 30L8 26L22 22L26 8Z" stroke="#1A1A1A" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" fill="#7BF1A8" />
+        <circle cx="50" cy="48" r="4" fill="#FF8FA3" stroke="#1A1A1A" stroke-width="2" />
+      </svg>
+
+      <div class="container hero-stage">
+        <!-- Bottom-Left Title Block -->
+        <div class="hero-title-block">
+          <span class="hero-name-tag">MUTHUSELVAM</span>
+          <h1 class="hero-headline">
+            <span class="hl-swash hl-yellow">AI Developer</span><br />
+            &amp; Software Engineer
+          </h1>
+          <p class="hero-tagline">
+            Building intelligent solutions. Turning ideas into reality.
+          </p>
+        </div>
+
+        <!-- Centerpiece Cut-Out Portrait -->
+        <div class="hero-portrait-wrap">
+          <div class="hero-portrait-backdrop" aria-hidden="true"></div>
+          <img
+            src="/assets/profile.png"
+            alt="Muthuselvam — AI Developer & Software Engineer"
+            class="hero-portrait-img"
+            id="heroPortrait"
+          />
+        </div>
+
+        <!-- Bottom-Right CTA -->
+        <div class="hero-cta-block">
+          <span class="hero-cta-note">peek inside!</span>
+          <svg class="hero-doodle-arrow" viewBox="0 0 110 70" fill="none" aria-hidden="true">
+            <path d="M12 10C35 8 65 20 76 54" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round" stroke-dasharray="4 4" />
+            <path d="M62 46L77 56L86 41" stroke="#1A1A1A" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+          </svg>
+          <a href="#work" class="sketch-btn sketch-btn-primary">
+            Explore My Work &darr;
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         QUICK-STATS STAMP RIBBON
+         ================================================================ -->
+    <section class="stats-ribbon-section" aria-label="Key highlights">
+      <div class="container">
+        <div class="stats-ribbon">
+          <div class="stat-stamp stat-stamp--yellow reveal-up">
+            <div class="stat-value">9.65 <span class="stat-value-sub">/ 10</span></div>
+            <div class="stat-label">B.Tech CSE (AI &amp; ML) CGPA</div>
+          </div>
+          <div class="stat-stamp stat-stamp--mint reveal-up">
+            <div class="stat-value">2&times; <span class="stat-value-sub">Dean&rsquo;s List</span></div>
+            <div class="stat-label">Honored in Both Semesters</div>
+          </div>
+          <div class="stat-stamp stat-stamp--sky reveal-up">
+            <div class="stat-value">12+ <span class="stat-value-sub">Projects</span></div>
+            <div class="stat-label">AI, Full-Stack &amp; Systems</div>
+          </div>
+          <div class="stat-stamp stat-stamp--coral reveal-up">
+            <div class="stat-value">Openturf AI</div>
+            <div class="stat-label">AI Software Engineer Intern</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         2. SECTION 01 // ABOUT
+         ================================================================ -->
+    <section id="about" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">01 // ABOUT</span>
+          <h2 class="section-title">
+            Sketching ideas into <span class="hl-swash hl-mint">working code</span>
+          </h2>
+        </div>
+
+        <div class="about-bento">
+          <!-- Left Column: Bio + Actions -->
+          <div class="sketch-card about-bio-card reveal-up">
+            <div>
+              <h3 class="about-bio-heading">
+                Hi, I'm <span class="hl-swash hl-yellow">Muthuselvam.</span>
+              </h3>
+              <p class="about-bio-text">
+                Second-year B.Tech Computer Science and Engineering student specialising in Artificial Intelligence and Machine Learning at <strong>SRM University-AP</strong>. Passionate about Generative AI, LLMs, AI agents, RAG, computer vision, and full-stack backend systems&mdash;learning by building practical applications that solve real-world problems.
+              </p>
+            </div>
+
+            <div class="about-actions">
+              <a href="https://github.com/mmuthuselvam298" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+                GitHub &#8599;
+              </a>
+              <a href="https://linkedin.com/in/muthuselvam-m" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+                LinkedIn &#8599;
+              </a>
+              <a href="mailto:mmuthuselvam298@gmail.com" class="sketch-btn sketch-btn-primary">
+                Email Me &#9993;
+              </a>
+            </div>
+          </div>
+
+          <!-- Center Column: Interactive 3D Developer ID Card -->
+          <div class="id-card-stage reveal-up">
+            <div class="id-lanyard-loop" aria-hidden="true"></div>
+            <div class="id-clip" aria-hidden="true"></div>
+            <div class="id-card" id="devIdCard">
+              <div class="id-card-top">
+                <span>DEVELOPER ID</span>
+                <span class="id-badge-pill">2025 // AI</span>
+              </div>
+              <div class="id-photo-frame">
+                <img src="/assets/profile.png" alt="Muthuselvam Developer ID Photo" />
+              </div>
+              <div class="id-card-name">MUTHUSELVAM</div>
+              <div class="id-card-role">AI &amp; ML Engineer</div>
+              <div class="id-card-org-wrap">
+                <span class="id-card-org">SRM University-AP</span>
+                <span class="id-deans-stamp">DEAN&rsquo;S LIST &times;2</span>
+              </div>
+              <div class="id-barcode" aria-hidden="true">
+                <svg width="190" height="30" viewBox="0 0 190 30" fill="none">
+                  <rect x="2" y="2" width="4" height="26" fill="#1A1A1A"/>
+                  <rect x="9" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="14" y="2" width="6" height="26" fill="#1A1A1A"/>
+                  <rect x="24" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="30" y="2" width="5" height="26" fill="#1A1A1A"/>
+                  <rect x="38" y="2" width="3" height="26" fill="#1A1A1A"/>
+                  <rect x="45" y="2" width="7" height="26" fill="#1A1A1A"/>
+                  <rect x="56" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="62" y="2" width="4" height="26" fill="#1A1A1A"/>
+                  <rect x="70" y="2" width="6" height="26" fill="#1A1A1A"/>
+                  <rect x="80" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="86" y="2" width="5" height="26" fill="#1A1A1A"/>
+                  <rect x="95" y="2" width="3" height="26" fill="#1A1A1A"/>
+                  <rect x="102" y="2" width="7" height="26" fill="#1A1A1A"/>
+                  <rect x="113" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="119" y="2" width="4" height="26" fill="#1A1A1A"/>
+                  <rect x="127" y="2" width="6" height="26" fill="#1A1A1A"/>
+                  <rect x="137" y="2" width="3" height="26" fill="#1A1A1A"/>
+                  <rect x="144" y="2" width="5" height="26" fill="#1A1A1A"/>
+                  <rect x="153" y="2" width="2" height="26" fill="#1A1A1A"/>
+                  <rect x="159" y="2" width="7" height="26" fill="#1A1A1A"/>
+                  <rect x="170" y="2" width="3" height="26" fill="#1A1A1A"/>
+                  <rect x="177" y="2" width="4" height="26" fill="#1A1A1A"/>
+                  <rect x="184" y="2" width="4" height="26" fill="#1A1A1A"/>
+                </svg>
+                <span class="id-barcode-num">ID-SRM-AIML-298</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Sticky Info + Handwritten Quote -->
+          <div class="about-right-col reveal-up">
+            <div class="sticky-info-card">
+              <div class="tape-strip" aria-hidden="true"></div>
+              <ul class="sticky-info-list">
+                <li>
+                  <span class="sticky-info-label">Education</span>
+                  <span class="sticky-info-value">B.Tech CSE (AI &amp; ML), 2nd Year</span>
+                </li>
+                <li>
+                  <span class="sticky-info-label">Academic Standing</span>
+                  <span class="sticky-info-value">CGPA: 9.65 &bull; 2&times; Dean&rsquo;s List</span>
+                </li>
+                <li>
+                  <span class="sticky-info-label">Experience</span>
+                  <span class="sticky-info-value">AI Software Engineer Intern @ Openturf AI</span>
+                </li>
+                <li>
+                  <span class="sticky-info-label">Languages</span>
+                  <span class="sticky-info-value">Tamil &bull; English &bull; Hindi</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="quote-note">
+              <p>
+                &ldquo;Turning complex ideas into practical applications through experimentation, creativity, and code.&rdquo;
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         3. SECTION 02 // SKILLS — Periodic Table of My Stack
+         ================================================================ -->
+    <section id="skills" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">02 // SKILLS</span>
+          <h2 class="section-title">
+            The <span class="hl-swash hl-sky">Periodic Table</span> of My Stack
+          </h2>
+          <p class="section-subtitle">
+            Filter by discipline or hover any element tile to inspect how I apply it in real-world AI and software builds.
+          </p>
+        </div>
+
+        <div class="skills-filters reveal-up" id="skillsFilters" role="tablist" aria-label="Skill categories">
+          <!-- Populated by JS -->
+        </div>
+
+        <div class="skills-layout">
+          <div class="periodic-grid" id="periodicGrid">
+            <!-- Populated by JS -->
+          </div>
+
+          <aside class="inspector-card reveal-up" id="skillInspector" aria-live="polite">
+            <div class="inspector-top">
+              <span class="inspector-kicker">Element Inspector</span>
+              <span class="inspector-cat-badge" id="inspectorCat">Languages</span>
+            </div>
+            <div class="inspector-symbol-box">
+              <span class="inspector-num" id="inspectorNum">01</span>
+              <span class="inspector-symbol" id="inspectorSymbol">Py</span>
+            </div>
+            <h3 class="inspector-name" id="inspectorName">Python</h3>
+            <p class="inspector-note" id="inspectorNote">
+              Primary language for AI pipelines, FastAPI backends, NLP workflows, and computer vision systems.
+            </p>
+            <p class="inspector-hint">Tip: Hover or tap any element tile to inspect.</p>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         4. SECTION 03 // WORK — Tabbed Accordion Project Showcase
+         ================================================================ -->
+    <section id="work" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">03 // WORK</span>
+          <h2 class="section-title">
+            Things <span class="hl-swash hl-coral">I've Built</span>
+          </h2>
+          <p class="section-subtitle">
+            Filter by domain to explore 12 AI, full-stack, computer vision, and systems builds.
+          </p>
+        </div>
+
+        <div class="work-controls-row reveal-up">
+          <div class="work-filters" id="workFilters" role="tablist" aria-label="Project categories">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="work-slide-controls" aria-label="Project slide navigation">
+            <button type="button" class="sketch-btn work-nav-btn" id="workPrevBtn" aria-label="Previous project">
+              &larr; Prev
+            </button>
+            <span class="work-counter" id="workCounter">01 / 12</span>
+            <button type="button" class="sketch-btn work-nav-btn" id="workNextBtn" aria-label="Next project">
+              Next &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div class="work-accordion reveal-up" id="workAccordion">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         5. SECTION 04 // EXPERIENCE & EDUCATION
+         ================================================================ -->
+    <section id="experience" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">04 // EXPERIENCE &amp; EDUCATION</span>
+          <h2 class="section-title">
+            Journey &amp; <span class="hl-swash hl-yellow">Milestones</span>
+          </h2>
+        </div>
+
+        <div class="timeline-wrap" id="timelineWrap">
+          <div class="timeline-track" aria-hidden="true">
+            <div class="timeline-ink-line" id="timelineInkLine"></div>
+          </div>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true"></div>
+            <div>
+              <div class="timeline-year">2025</div>
+              <span class="timeline-type">Industry</span>
+            </div>
+            <div class="sketch-card timeline-card">
+              <h3 class="timeline-role">AI Software Engineer Intern</h3>
+              <div class="timeline-org">Openturf AI &bull; Two-month summer internship</div>
+              <p class="timeline-summary">
+                Hands-on exposure to AI software engineering, backend systems, and professional full-stack development workflows.
+              </p>
+            </div>
+          </article>
+
+          <article class="timeline-item reveal-up">
+            <div class="timeline-node" aria-hidden="true" style="background: var(--hl-sky);"></div>
+            <div>
+              <div class="timeline-year">2024&ndash;28</div>
+              <span class="timeline-type" style="background: var(--hl-sky);">Education</span>
+            </div>
+            <div class="sketch-card-alt timeline-card">
+              <h3 class="timeline-role">B.Tech in Computer Science &amp; Engineering</h3>
+              <div class="timeline-org">SRM University-AP &bull; Specialisation: AI &amp; ML (Second Year)</div>
+              <div class="timeline-pills">
+                <span class="timeline-honor-pill">CGPA: 9.65 / 10</span>
+                <span class="timeline-honor-pill is-mint">Dean&rsquo;s List &mdash; Semesters 1 &amp; 2</span>
+              </div>
+              <ul class="timeline-bullets">
+                <li>Specialising in Artificial Intelligence &amp; Machine Learning alongside core DSA, DBMS, OS, and Computer Networks.</li>
+                <li>Maintained consistent top academic standing across both semesters while shipping applied AI &amp; full-stack builds.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. SECTION 05 // HACKATHONS & INTERESTS
+         ================================================================ -->
+    <section id="hackathons" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">05 // HACKATHONS &amp; HONORS</span>
+          <h2 class="section-title">
+            Proud Moments &amp; <span class="hl-swash hl-mint">Focus Areas</span>
+          </h2>
+        </div>
+
+        <div class="hackathons-grid">
+          <article class="sketch-card hackathon-card reveal-up">
+            <div class="tape-strip" style="top: -11px; left: 20px; transform: rotate(4deg);" aria-hidden="true"></div>
+            <span class="hackathon-tag" style="background: var(--hl-yellow);">Academic Honor</span>
+            <h3 class="hackathon-title">Dean&rsquo;s List Honoree (2&times;)</h3>
+            <p class="hackathon-meta">SRM University-AP &bull; Recognized in both Semester 1 &amp; Semester 2 with a 9.65 CGPA.</p>
+          </article>
+
+          <article class="sketch-card-alt hackathon-card reveal-up">
+            <span class="hackathon-tag">Hackathon</span>
+            <h3 class="hackathon-title">Smart India Hackathon (SIH)</h3>
+            <p class="hackathon-meta">Participant &bull; AI/ML problem-solving &amp; rapid prototyping.</p>
+          </article>
+
+          <article class="sketch-card hackathon-card reveal-up">
+            <span class="hackathon-tag" style="background: var(--hl-sky);">Hackathon</span>
+            <h3 class="hackathon-title">Google Development Hackathon</h3>
+            <p class="hackathon-meta">Participant &bull; Full-stack &amp; AI application engineering.</p>
+          </article>
+
+          <article class="sketch-card-alt hackathon-card reveal-up">
+            <span class="hackathon-tag" style="background: var(--hl-mint);">Hackathon 2026</span>
+            <h3 class="hackathon-title">Hackyard Build 2026</h3>
+            <p class="hackathon-meta">Participant &bull; Submitted Vision Path AI.</p>
+          </article>
+
+          <article class="sketch-card hackathon-card reveal-up">
+            <div class="tape-strip" style="top: -11px; right: 20px; transform: rotate(-5deg);" aria-hidden="true"></div>
+            <span class="hackathon-tag" style="background: var(--hl-coral);">AI Security</span>
+            <h3 class="hackathon-title">RAKSHAM &mdash; AI Cybersecurity Hackathon</h3>
+            <p class="hackathon-meta">Participant &bull; AI threat-detection engineering.</p>
+          </article>
+
+          <article class="sketch-card-alt hackathon-card reveal-up">
+            <span class="hackathon-tag" style="background: var(--hl-yellow);">Travel-Tech AI</span>
+            <h3 class="hackathon-title">TBO VOYAGEHACK 4.0</h3>
+            <p class="hackathon-meta">Team Participant &bull; Travel-tech AI &amp; collaborative system design.</p>
+          </article>
+        </div>
+
+        <div class="sketch-card interests-box reveal-up">
+          <h3 class="interests-heading">Areas of Interest</h3>
+          <div class="interests-cloud">
+            <span class="interest-pill c-yellow">Generative AI &amp; LLMs</span>
+            <span class="interest-pill c-mint">AI Agents &amp; Agentic Workflows</span>
+            <span class="interest-pill c-sky">Retrieval-Augmented Generation (RAG)</span>
+            <span class="interest-pill c-coral">Computer Vision</span>
+            <span class="interest-pill c-yellow">Natural Language Processing</span>
+            <span class="interest-pill c-mint">Privacy Engineering</span>
+            <span class="interest-pill c-sky">Backend &amp; Full-Stack</span>
+            <span class="interest-pill c-coral">Distributed Systems</span>
+            <span class="interest-pill c-yellow">Intelligent Automation</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         6. SECTION 06 // CERTIFICATES — Interactive Split-Stage Deck
+         ================================================================ -->
+    <section id="certificates" class="section">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-kicker">06 // CERTIFICATES</span>
+          <h2 class="section-title">
+            Verified <span class="hl-swash hl-yellow">Credentials</span> &amp; Internships
+          </h2>
+          <p class="section-subtitle">
+            Flip through internship completion letters, AI specializations, and cloud certifications taped into my sketchbook.
+          </p>
+        </div>
+
+        <div class="cert-controls-row reveal-up">
+          <div class="cert-filters" id="certFilters" role="tablist" aria-label="Certificate categories">
+            <!-- Populated by JS -->
+          </div>
+
+          <div class="work-slide-controls" aria-label="Certificate deck navigation">
+            <button type="button" class="sketch-btn work-nav-btn" id="certPrevBtn" aria-label="Previous certificate">
+              &larr; Prev
+            </button>
+            <span class="work-counter" id="certCounter">01 / 12</span>
+            <button type="button" class="sketch-btn work-nav-btn" id="certNextBtn" aria-label="Next certificate">
+              Next &rarr;
+            </button>
+          </div>
+        </div>
+
+        <div class="cert-stage reveal-up">
+          <!-- Left: Fanned Sketchbook Card Deck -->
+          <div class="cert-deck-col" id="certDeckStage">
+            <div class="cert-deck-stack" id="certDeckStack">
+              <!-- Upcoming peeking cards + active card populated by JS -->
+            </div>
+          </div>
+
+          <!-- Right: Animated Details Panel -->
+          <div class="sketch-card cert-details-panel" id="certDetailsPanel" aria-live="polite">
+            <div class="cert-details-meta">
+              <span class="cert-issuer-pill" id="certIssuer">OpenTurf Technologies Pvt. Ltd.</span>
+              <span class="cert-date-stamp" id="certDate">Jun &ndash; Jul 2026</span>
+            </div>
+
+            <h3 class="cert-details-title">
+              <span class="hl-swash hl-yellow" id="certTitleSwash">OpenTurf Technologies &mdash; Internship Completion</span>
+            </h3>
+
+            <p class="cert-details-text" id="certNarrative">
+              Completed a two-month Software Engineer Internship at OpenTurf Technologies in Bengaluru, contributing to production AI engineering workflows and real-world software delivery.
+            </p>
+
+            <div class="cert-skills-label">Verified Skills</div>
+            <div class="cert-skills-row" id="certSkills">
+              <!-- Populated by JS -->
+            </div>
+
+            <div class="cert-details-footer">
+              <button type="button" class="sketch-btn sketch-btn-primary" id="certOpenBtn">
+                View Full Certificate &#8599;
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Bottom Interactive Filmstrip -->
+        <div class="cert-filmstrip reveal-up" id="certFilmstrip" aria-label="Jump to certificate">
+          <!-- Populated by JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         7. SECTION 07 // CONTACT — Notebook Sign-Off Footer
+         ================================================================ -->
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="sketch-card contact-card reveal-up">
+          <span class="section-kicker" style="margin-bottom: 20px;">07 // CONTACT</span>
+          <h2 class="contact-headline">
+            Let&rsquo;s build something <span class="hl-swash hl-yellow">intelligent</span> together.
+          </h2>
+
+          <svg class="contact-squiggle" viewBox="0 0 320 20" fill="none" aria-hidden="true">
+            <path d="M4 12C35 4 62 18 92 10C122 2 152 17 182 9C212 1 242 16 272 9C292 4 306 11 316 9" stroke="#1A1A1A" stroke-width="3" stroke-linecap="round" />
+          </svg>
+
+          <div class="contact-copy-row">
+            <button class="copy-email-btn" id="copyEmailBtn" type="button" data-email="mmuthuselvam298@gmail.com">
+              <span>&#9993; mmuthuselvam298@gmail.com</span>
+              <span style="font-size: 0.78rem; padding: 2px 8px; background: #fff; border: 1.5px solid #1A1A1A; border-radius: 6px;">Copy</span>
+            </button>
+          </div>
+
+          <div class="social-pills">
+            <a href="https://github.com/mmuthuselvam298" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+              GitHub &#8599;
+            </a>
+            <a href="https://linkedin.com/in/muthuselvam-m" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+              LinkedIn &#8599;
+            </a>
+            <a href="https://codechef.com/users/muthu_298" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+              CodeChef &#8599;
+            </a>
+            <a href="https://instagram.com/dr_doom_ms_" target="_blank" rel="noopener noreferrer" class="sketch-btn">
+              Instagram &#8599;
+            </a>
+          </div>
+        </div>
+
+        <footer class="footer-signoff">
+          Hand-inked in code by Muthuselvam &bull; Pure JS + Lenis + GSAP
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="copied-toast" id="copiedToast" role="status" aria-live="polite">
+    Copied!
+  </div>
+
+  <button class="back-to-top-btn" id="backToTopBtn" type="button" aria-label="Back to top">
+    &uarr;
+  </button>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="cert-lightbox" id="certLightbox" role="dialog" aria-modal="true" aria-labelledby="certLightboxTitle" hidden>
+    <div class="cert-lightbox-backdrop" id="certLightboxBackdrop"></div>
+    <div class="cert-lightbox-dialog">
+      <header class="cert-lightbox-header">
+        <div>
+          <span class="cert-lightbox-kicker" id="certLightboxIssuer">Issuer</span>
+          <h3 class="cert-lightbox-title" id="certLightboxTitle">Certificate Title</h3>
+        </div>
+        <div class="cert-lightbox-actions">
+          <a href="#" target="_blank" rel="noopener noreferrer" class="sketch-btn work-nav-btn" id="certLightboxNewTab">
+            Open File &#8599;
+          </a>
+          <button type="button" class="cert-lightbox-close" id="certLightboxClose" aria-label="Close certificate preview">
+            &times;
+          </button>
+        </div>
+      </header>
+      <div class="cert-lightbox-body" id="certLightboxBody">
+        <!-- Populated by JS -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/src/js/main.js"></script>
+</body>
+</html>
